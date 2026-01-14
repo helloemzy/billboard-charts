@@ -54,6 +54,26 @@ hot-100 chart from 2018-04-28
 # ...
 ```
 
+API Server
+----------
+
+This repo includes a small FastAPI wrapper for serving chart data.
+
+Run locally:
+
+```
+pip install -r requirements.txt
+uvicorn api:app --host 0.0.0.0 --port 8000
+```
+
+Example request:
+
+```
+GET /chart/hot-100
+GET /chart/billboard-200
+GET /chart/hot-100?date=2024-01-06
+```
+
 Guide
 -----
 
